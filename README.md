@@ -15,6 +15,7 @@
 ## 직접 만든 것
 
 - **[ai-factory](https://github.com/nicement/ai-factory):** AI 에이전트가 계획·구현·리뷰하고, 승인과 병합은 사람이 하는 개발 자동화 도구
+- **[waiting-room](https://github.com/nicement/waiting-room):** 접속이 몰릴 때 정원을 지키며 먼저 온 순서대로 들여보내는 가상 대기실 (Bun, Fastify, Redis)
 - **[발송비서](https://balsongbiseo.web.app):** 손글씨 메모와 송장 사진을 택배 접수용 엑셀로 정리하는 웹앱 ([코드](https://github.com/nicement/balsongbiseo))
 - **[나는 지구](https://iamearth.web.app):** 폰을 하늘로 들면 그 방향의 별자리와 행성을 보여 주는 어린이용 웹앱 ([코드](https://github.com/nicement/iamearth))
 
