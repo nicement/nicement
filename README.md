@@ -1,3 +1,15 @@
+# Full-Stack Engineer · AI Product Development · Tech Lead Experience
+
+Building software since September 2011. I have worked as a full-stack, backend, and AI engineer and as a tech lead, building products end to end — from backend to UI to deployment.
+
+- Led a development team of up to 5 engineers and introduced AI agents into the team's workflow: intent definition (`Intent.md`), design system, TechSpec and test cases, and Playwright QA automation.
+- Built [ai-factory](https://github.com/nicement/ai-factory), a development automation tool where AI agents plan, implement, and review, while approval and merging stay with the human.
+- Also built [waiting-room](https://github.com/nicement/waiting-room) (virtual waiting room on Bun, Fastify, Redis), [Balsongbiseo](https://balsongbiseo.web.app) (handwritten waybill photos to Excel), and [I Am Earth](https://iamearth.web.app) (sky guide for kids).
+
+Contact: nicement@gmail.com
+
+---
+
 # 풀스택 엔지니어 · AI 제품 개발 · 테크리드 경험
 
 2011년 9월부터 개발해 왔습니다. 풀스택, 백엔드, AI 엔지니어와 테크리드로 일했고, 백엔드부터 화면, 배포까지 제품을 직접 만듭니다.
