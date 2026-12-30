@@ -1,0 +1,18 @@
+# 풀스택 엔지니어 · AI 제품 개발 · 테크리드 경험
+
+2011년 9월부터 개발해 왔습니다. 풀스택, 백엔드, AI 엔지니어와 테크리드로 일했고, 백엔드부터 화면, 배포까지 제품을 직접 만듭니다.
+
+## 테크리드로 한 일
+
+- 최대 5명 규모의 개발팀을 이끌었습니다.
+- 전통적인 개발 방식에 AI 에이전트를 도입해 활용했고, AI 네이티브 팀으로 바꾸기 위해 노력했습니다.
+
+## 직접 만든 것
+
+- **[ai-factory](https://github.com/nicement/ai-factory):** AI 에이전트가 계획·구현·리뷰하고, 승인과 병합은 사람이 하는 개발 자동화 도구
+- **[발송비서](https://balsongbiseo.web.app):** 손글씨 메모와 송장 사진을 택배 접수용 엑셀로 정리하는 웹앱 ([코드](https://github.com/nicement/balsongbiseo))
+- **[나는 지구](https://iamearth.web.app):** 폰을 하늘로 들면 그 방향의 별자리와 행성을 보여 주는 어린이용 웹앱 ([코드](https://github.com/nicement/iamearth))
+
+## 연락처
+
+nicement@gmail.com
